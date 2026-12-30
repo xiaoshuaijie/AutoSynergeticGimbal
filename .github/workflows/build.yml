@@ -1,0 +1,24 @@
+name: AutoSynergeticGimbal
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    name: ${{ matrix.test }}
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        test: [probe, host]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: module
+      - name: Restore pinned dependencies
+        run: bash module/.github/prepare.sh
+      - name: Compile and check
+        run: bash module/tests/run.sh "${{ matrix.test }}"
+      - uses: actions/upload-artifact@v4
+        if: always() && matrix.test == 'host'
+        with:
+          name: control-events
+          path: build/host_tests/auto_synergetic/events_*.csv

@@ -1,0 +1,16 @@
+AutoSynergeticGimbal
+
+Derived from FHU-RoboMaster/SynergeticGimbal (deac6940ee8ab1c752578d011c8fbc009cc1ba74)
+https://github.com/FHU-RoboMaster/SynergeticGimbal
+and xiaoshuaijie/AutoGimbal (5bfe9dab29fc2e52a973d2b1cfb422ebe1363052)
+https://github.com/xiaoshuaijie/AutoGimbal
+
+AutoGimbal derives from FHU-RoboMaster/Gimbal (3efd9fca0fa3abc0800faec320fef9a38a8ba5b3)
+https://github.com/FHU-RoboMaster/Gimbal
+The model controller credits SCNU-Vanguard/NeckGimbal
+https://github.com/SCNU-Vanguard/NeckGimbal
+
+The upstream projects are distributed under Apache-2.0. See LICENSE.
+Changes include a standalone XRobot module, independent axis selection, platform
+rate control and observer, ZYX feedback, nine-float input with paired metadata,
+output interlocks, integration tests and documentation.
