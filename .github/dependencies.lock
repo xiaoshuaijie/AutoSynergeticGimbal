@@ -1,0 +1,5 @@
+Middlewares/Third_Party/LibXR 526dad3602a4666a8b1b2ea1e34a7979246fc2aa https://github.com/FHU-RoboMaster/libxr.git
+Modules/FHU-RoboMaster/CMD 25e5e0fb8a33d8450605ae33a848a1c412fd0952 mirrors/CMD.bundle
+Modules/FHU-RoboMaster/DR16 236d858be3d8ea7cdb6f17dd12b2b0eeab227baf mirrors/DR16.bundle
+Modules/FHU-RoboMaster/Motor 33d461141f03a3fd0830c3e0e19007d35c1099b7 https://github.com/FHU-RoboMaster/Motor.git
+Modules/FHU-RoboMaster/EventBinder d62e18368aba8f324cfd4f306958d1d827bdd456 mirrors/EventBinder.bundle
